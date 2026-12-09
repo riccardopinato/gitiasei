@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "record_type": "PLAY_ENROLLMENT_STAGE",
+  "repository": "riccardopinato/gitiasei",
+  "source_sha": "1042529990aba6476e7e3cd6c871522cc26fbe94",
+  "status": "WEB_PWA_CONCEPT_NO_ANDROID_RELEASE",
+  "application_id": null,
+  "release_kit_version": null,
+  "release_authorized": false,
+  "store_certified": false,
+  "reason": "Sito/PWA in React, mappe e dati fittizi, nessun Android App Bundle; concept GTA VI non affiliato",
+  "owner_required": [
+    "Decide if Android Play distribution is desired",
+    "Verify publisher/legal/trader/merchant and monetization",
+    "Approve native Android implementation and Play release separately"
+  ]
+}
